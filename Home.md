@@ -1,1 +1,1 @@
-Welcome to the front wiki!
+TradingBot-Frontend 위키입니다!
